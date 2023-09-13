@@ -29,10 +29,10 @@ resume_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trig
 <br>
 
 ### 4. Parameters
-~robot_frame (string, default: "base_footprint")
+~robot_frame (string, default: "base_footprint")  
 　　ロボット本体のフレーム名。
 
-~world_frame (string, default: "map")
+~world_frame (string, default: "map")  
 　　マップのフレーム名
 
 ~max_update_rate (float, default: 10.0)
@@ -71,14 +71,14 @@ finish_pose:
 これに加え、以下の3つの要素を追加することができます。  
 
 1. vel (float, default: 1.0)  
-　　そのウェイポイントに向かうまでの速度を、[[velocity_controller]] のパラメータ max_vel_param に指定した値 * vel に制限できます。
+そのウェイポイントに向かうまでの速度を、[[velocity_controller]] のパラメータ max_vel_param に指定した値 * vel に制限できます。
 
 2. rad (float, default: 0.8)  
-　　そのウェイポイントへの到達判定距離(m)を指定できます。
+そのウェイポイントへの到達判定距離(m)を指定できます。
 
 3. stop (bool, default: false)  
-　　そのウェイポイント上で停止するかを指定できます。このとき、到達判定距離にはパラメータ ~min_dist_err の値が使用されます。  
-　　ナビゲーションを再開するには、resume_nav サービスを利用します。
+そのウェイポイント上で停止するかを指定できます。このとき、到達判定距離にはパラメータ ~min_dist_err の値が使用されます。  
+ナビゲーションを再開するには、resume_nav サービスを利用します。
 
 
 

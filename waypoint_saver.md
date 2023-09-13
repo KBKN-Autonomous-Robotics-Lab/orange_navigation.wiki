@@ -57,6 +57,6 @@ finish_pose:
 ```
 
 各ウェイポイントには、座標といくつかのパラメータが含まれます。
-パラメータの説明については、[[waypoint_nav]] をご覧ください。
+パラメータの説明については、[waypoint_nav/Required YAML Format](https://github.com/KBKN-Autonomous-Robotics-Lab/orange_navigation/wiki/waypoint_nav#5-required-yaml-format) をご覧ください。
 
 

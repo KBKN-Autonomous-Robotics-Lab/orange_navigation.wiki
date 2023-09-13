@@ -4,51 +4,51 @@
 
 
 ### 1. Subscribed Topics
-cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/en/api/geometry_msgs/html/msg/Twist.html))
+- cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/en/api/geometry_msgs/html/msg/Twist.html))
 
-scan ([sensor_msgs/LaserScan](http://docs.ros.org/en/api/sensor_msgs/html/msg/LaserScan.html))
+- scan ([sensor_msgs/LaserScan](http://docs.ros.org/en/api/sensor_msgs/html/msg/LaserScan.html))
 
 <br>
 
 ### 2. Published Topics
-waypoint_num ([std_msgs/UInt16](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/UInt16.html))
+- waypoint_num ([std_msgs/UInt16](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/UInt16.html))
 
-max_vel ([std_msgs/Float32](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/Float32.html))
+- max_vel ([std_msgs/Float32](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/Float32.html))
 
-waypoints ([geometry_msgs/PoseArray](https://docs.ros.org/en/api/geometry_msgs/html/msg/PoseArray.html))
+- waypoints ([geometry_msgs/PoseArray](https://docs.ros.org/en/api/geometry_msgs/html/msg/PoseArray.html))
 
 <br>
 
 ### 3. Services
-start_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
+- start_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
 
-stop_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
+- stop_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
 
-resume_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
+- resume_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
 
 <br>
 
 ### 4. Parameters
-~robot_frame (string, default: "base_footprint")  
-　　ロボット本体のフレーム名。
+- ~robot_frame (string, default: "base_footprint")  
+ロボット本体のフレーム名。
 
-~world_frame (string, default: "map")  
-　　マップのフレーム名
+- ~world_frame (string, default: "map")  
+マップのフレーム名
 
-~max_update_rate (float, default: 10.0)
+- ~max_update_rate (float, default: 10.0)
 
-~filename (string, default: "")
+- ~filename (string, default: "")
 
-~StartFromTheMiddle (bool, default: false)
+- ~StartFromTheMiddle (bool, default: false)
 
-~min_dist_err (float, default: 0.3)
+- ~min_dist_err (float, default: 0.3)
 
-~min_yaw_err (float, default: 0.3)
+- ~min_yaw_err (float, default: 0.3)
 
 <br>
 
 ### 5. Required tf Transforms
-(value of "~world_frame" parameter) → (value of "~robot_frame" parameter)
+- (value of "~world_frame" parameter) → (value of "~robot_frame" parameter)
 
 <br>
 

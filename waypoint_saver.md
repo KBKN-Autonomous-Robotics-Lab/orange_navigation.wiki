@@ -1,4 +1,5 @@
-このノードは、SLAMを行ないながらウェイポイントを記録・保存するためのものです。
+このノードは、SLAMを行ないながらウェイポイントを記録・保存するためのものです。ただし、ノード自体にSLAMを行なう機能はありません。
+既存のSLAMパッケージ利用して、グローバル座標系からロボット座標系へのTFを発行しておく必要があります。
 
 ### 1. Subscribed Topics
 waypoints_joy ([sensor_msgs/Joy](http://docs.ros.org/en/api/sensor_msgs/html/msg/Joy.html))  

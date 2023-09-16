@@ -4,27 +4,38 @@
 
 
 ### 1. Subscribed Topics
-- cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/en/api/geometry_msgs/html/msg/Twist.html))
+- cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/en/api/geometry_msgs/html/msg/Twist.html))  
+ロボットへの速度指令。ロボットが動いているか、静止しているかをチェックする。
 
-- scan ([sensor_msgs/LaserScan](http://docs.ros.org/en/api/sensor_msgs/html/msg/LaserScan.html))
+- scan ([sensor_msgs/LaserScan](http://docs.ros.org/en/api/sensor_msgs/html/msg/LaserScan.html))  
+ウェイポイント周辺に障害物があるかチェックする。
 
 <br>
 
 ### 2. Published Topics
-- waypoint_num ([std_msgs/UInt16](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/UInt16.html))
+- waypoint_num ([std_msgs/UInt16](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/UInt16.html))  
+システム全体で、何番目のウェイポイントに向かっているかを共有する。
 
-- max_vel ([std_msgs/Float32](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/Float32.html))
+- max_vel ([std_msgs/Float32](http://docs.ros.org/en/noetic/api/std_msgs/html/msg/Float32.html))  
+[[velocity_controller]] に最大速度を設定する。
 
-- waypoints ([geometry_msgs/PoseArray](https://docs.ros.org/en/api/geometry_msgs/html/msg/PoseArray.html))
+- waypoints ([geometry_msgs/PoseArray](https://docs.ros.org/en/api/geometry_msgs/html/msg/PoseArray.html))  
+rvizにウェイポイントを表示する。
 
 <br>
 
 ### 3. Services
-- start_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
+- start_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))  
+ナビゲーションの開始。
 
-- stop_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
+- stop_wp_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))  
+ナビゲーションの一時停止。
 
-- resume_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))
+- resume_nav ([std_srvs/Trigger](http://docs.ros.org/en/api/std_srvs/html/srv/Trigger.html))  
+ナビゲーションの再開。
+
+start_wp_nav, resume_nav は [rviz_plugins](https://github.com/KBKN-Autonomous-Robotics-Lab/orange_navigation/tree/db021dd9c6911577aabe85a81a727034ece552b3/rviz_plugins) によりrviz上に表示されるボタンからコールされる。
+stop_wp_nav は、システム内部からコールされる。
 
 <br>
 
@@ -35,15 +46,20 @@
 - ~world_frame (string, default: "map")  
 マップのフレーム名
 
-- ~max_update_rate (float, default: 10.0)
+- ~max_update_rate (float, default: 10.0)  
+メインループのレート。
 
-- ~filename (string, default: "")
+- ~filename (string, default: "")  
+ウェイポイントを記述したyamlファイルのパス。
 
-- ~StartFromTheMiddle (bool, default: false)
+- ~StartFromTheMiddle (bool, default: false)  
+近くのウェイポイントから始めるかどうか。
 
-- ~min_dist_err (float, default: 0.3)
+- ~min_dist_err (float, default: 0.3)  
+ウェイポイントのパラメータ stop により停止するときの、到達判定距離(m)。
 
-- ~min_yaw_err (float, default: 0.3)
+- ~min_yaw_err (float, default: 0.3)  
+ウェイポイントのパラメータ stop により停止するときの、到達判定角度(rad)。
 
 <br>
 

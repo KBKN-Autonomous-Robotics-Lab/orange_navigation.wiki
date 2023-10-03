@@ -29,7 +29,7 @@
 <br>
 
 ### 6. Required YAML Format
-[[waypoint_nav]] に指定するウェイポイントファイルの中で、"tandem_start", "tandem_end" の2つのパラメータを特定のウェイポイントに与えることで、縦列対策を有効化できます。
+[[waypoint_nav]] とこのノードに指定するウェイポイントファイルの中で、"tandem_start", "tandem_end" の2つのパラメータを特定のウェイポイントに与えることで、縦列対策を有効化できます。
 以下はウェイポイントファイルの例です。
 ```
 waypoints:

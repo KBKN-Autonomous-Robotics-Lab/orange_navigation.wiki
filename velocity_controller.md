@@ -12,3 +12,11 @@ move_baseにより出力される速度指令。
 ### 2. Published Topics
 - cmd_vel_out ([geometry_msgs/Twist](http://docs.ros.org/en/noetic/api/geometry_msgs/html/msg/Twist.html))  
 調整後の速度指令。ロボットを動かすための速度指令にこのトピックを指定する必要がある。
+
+
+### 3. Parameters
+- ~max_vel_param (string, default: "/move_base/TrajectoryPlannerROS/max_vel_x")  
+move_baseに指定する、ロボットの最大速度のパラメータの名前。
+
+- ~min_vel_param (string, default: "/move_base/TrajectoryPlannerROS/min_vel_x")  
+move_baseに指定する、ロボットの最低速度のパラメータの名前。

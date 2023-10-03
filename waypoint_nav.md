@@ -2,6 +2,7 @@
 また、速度調整を実現するために [[velocity_controller]] と同時に起動することを前提としています。
 オプションで、[[tandem_run_manager]] を起動することで、縦列に対応することができます。
 
+<br>
 
 ### 1. Subscribed Topics
 - cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/en/api/geometry_msgs/html/msg/Twist.html))  

@@ -19,6 +19,8 @@ free_thresh: 0.25
 4. Finish Pose（最終ゴール）の変更
 5. 編集したウェイポイントファイルの上書き・別名保存
 
-機能や操作方法の詳細は、以下のPDFファイルにまとめました。  
+機能や操作方法の詳細は、以下のPDFファイルにまとめました。
+
+
 [waypoint_managerの使い方.pdf](https://github.com/KBKN-Autonomous-Robotics-Lab/orange_navigation/files/12916231/waypoint_manager.pdf)
 

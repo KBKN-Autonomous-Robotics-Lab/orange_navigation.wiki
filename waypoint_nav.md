@@ -72,7 +72,7 @@ stop_wp_nav は、システム内部からコールされる。
 ### 6. Required YAML Format
 基本的に、[[waypoint_nav]] により出力したYAMLファイルを利用します。
 
-```
+```yaml
 waypoints:
 - point: {x: 1.0, y: 0.0, z: 0.0, vel: 1.0, rad: 0.8, stop: false}
 - point: {x: 2.0, y: 0.0, z: 0.0, vel: 1.0, rad: 0.8, stop: true}

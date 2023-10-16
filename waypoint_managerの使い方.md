@@ -1,0 +1,1 @@
+waypoint_manager は、[[waypoint_saver]] により記録したウェイポイントファイルをGUIで編集するためのPythonアプリケーションです。

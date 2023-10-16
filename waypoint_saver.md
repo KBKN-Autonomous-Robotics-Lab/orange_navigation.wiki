@@ -47,7 +47,7 @@ sensor_msgs/Joy のフィールド buttons のインデックス。
 ### 5. Output YAML Format
 以下の形式のYAMLファイルを出力します。
 
-```
+```yaml
 waypoints:
 - point: {x: 1.0, y: 0.0, z: 0.0, vel: 1.0, rad: 0.8, stop: false}
 - point: {x: 2.0, y: 0.0, z: 0.0, vel: 1.0, rad: 0.8, stop: false}

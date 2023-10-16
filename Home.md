@@ -17,6 +17,6 @@ Welcome to the orange_navigation wiki!
 このPythonスクリプトは、waypoint_saverで保存したウェイポイントをGUIで編集するためのものです。
 詳細は以下のページを確認してください。
 
-[[waypoint_managerの使い方]]
+[[waypoint_managerの 使い方]]
 
 

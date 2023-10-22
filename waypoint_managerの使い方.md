@@ -9,11 +9,13 @@ ROS の map_server の機能を利用した保存した環境地図の画像と�
 image: map.pgm  # 地図画像の絶対パスまたは相対パス。この例ではyamlファイルと同じディレクトリに map.pgm が必要
 mode: trinary
 resolution: 0.05
-origin: [-1.6, -1.8, 0]
+origin: [-1.6, -1.8, 0]  # 右方向にx軸、上方向にy軸をとったときの、原点からみた画像左下のxy座標（3つ目の要素は回転だが無視）
 negate: 0
 occupied_thresh: 0.65
 free_thresh: 0.25
 ```
+
+origin で原点の位置が決まります。3つ目の要素は地図画像の回転角を表しますが、move_base の costmap はこの回転に対応していないようなので無視します。
 
 <br>
 
